@@ -82,7 +82,7 @@
 ## 기술 스택
 | 분야 | 사용 |
 | --- | --- |
-| 서버 | Python 3.11, Django 4.2 |
+| 서버 | Python 3.11, Django 4.2, APScheduler (방 자동 마감) |
 | 화면 | Django 템플릿, HTML·CSS·JavaScript, Bootstrap 5 |
 | DB | MySQL 8.4 (PyMySQL), SQLite (로컬 간단 실행) |
 | AI·데이터 | XGBoost, scikit-learn, NumPy, geopy, pyproj |
