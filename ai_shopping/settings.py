@@ -133,6 +133,22 @@ DATABASES = {
     }
 }
 
+# Docker(docker-compose.yml)로 실행하면 DB_HOST가 주어지므로 MySQL 사용
+# 접속 정보는 환경변수(.env 또는 docker-compose.yml)에서만 읽음
+if os.getenv('DB_HOST'):
+    DATABASES['default'] = {
+        'ENGINE': 'django.db.backends.mysql',
+        'NAME': os.getenv('DB_NAME', 'grocery'),
+        'USER': os.getenv('DB_USER', ''),
+        'PASSWORD': os.getenv('DB_PASSWORD', ''),
+        'HOST': os.getenv('DB_HOST'),
+        'PORT': os.getenv('DB_PORT', '3306'),
+        'OPTIONS': {
+            'charset': 'utf8mb4',
+            'init_command': "SET sql_mode='STRICT_TRANS_TABLES'",
+        },
+    }
+
 # 배포 환경(Render)에서는 PostgreSQL 사용
 # DATABASE_URL 환경변수가 있으면 자동으로 PostgreSQL로 전환
 if DJ_DATABASE_URL_AVAILABLE:

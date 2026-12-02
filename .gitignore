@@ -152,3 +152,19 @@ media/
 # Secret files
 .env
 secrets.json
+
+# ── 템플릿에서 추가 (비밀·큰 파일·개인 설정) ──
+.env.*
+!.env.example
+*serviceAccount*.json
+*.pem
+*.key
+# 발표 자료·영상은 저장소에 올리지 않음
+*.mp4
+*.mov
+*.pptx
+*.zip
+# 개인 설정
+CLAUDE.local.md
+.claude/settings.local.json
+desktop.ini
