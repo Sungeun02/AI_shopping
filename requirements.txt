@@ -15,3 +15,4 @@ gunicorn
 psycopg2-binary
 whitenoise
 dj-database-url
+apscheduler>=3.10,<4
