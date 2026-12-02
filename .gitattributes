@@ -1,0 +1,13 @@
+# 줄 끝 자동 정리 (Windows·맥·리눅스가 섞여도 diff가 깨지지 않게)
+* text=auto
+
+# 셸 스크립트는 리눅스·맥에서 실행되므로 항상 LF
+*.sh text eol=lf
+
+# 바이너리
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.wav binary
+*.pdf binary
